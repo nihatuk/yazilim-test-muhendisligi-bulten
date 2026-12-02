@@ -1,0 +1,313 @@
+{
+  "fetched_at": "2026-12-02T01:21:14.438844",
+  "total": 34,
+  "items": [
+    {
+      "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+      "link": "https://testguild.com/podcast/a614-imran/",
+      "summary": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio [&hellip;]",
+      "source": "Test Guild",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 15:07:15 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Your Coding Agent Wrote the Test. Who Checks It? with Donovan Brady",
+      "link": "https://testguild.com/podcast/a613-donovan/",
+      "summary": "About This Episode: Your coding agent just wrote the test. Who checks it? Donovan Brady of Leapwork is back on [&hellip;]",
+      "source": "Test Guild",
+      "lang": "en",
+      "date": "Tue, 24 Nov 2026 21:17:30 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Which parts of your app deserve the most testing?",
+      "link": "https://www.cypress.io/blog/which-parts-of-your-app-deserve-the-most-testing/",
+      "summary": "No team can test everything. The parts of your app that deserve the most testing are the ones where a failure would cost the most, across what users judge and what they assume. Learn how to find them, surface by surface.",
+      "source": "Cypress Blog",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 14:51:36 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Cypress Ambassador Spotlight: Saran Kumar",
+      "link": "https://www.cypress.io/blog/cypress-ambassador-spotlight-saran-kumar/",
+      "summary": "Every strong community has people who show up for others. They answer the question in the channel, review the flaky test, and walk a new teammate through their first spec. The Cypress Ambassador program recognizes those people, and our Ambassador Spotlight series introduces you to them: how they got...",
+      "source": "Cypress Blog",
+      "lang": "en",
+      "date": "Wed, 25 Nov 2026 17:10:48 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Playwright MCP for testers: uses and limits | mabl",
+      "link": "https://www.mabl.com/blog/playwright-mcp-for-testers",
+      "summary": "Playwright MCP is a popular way to give your coding agent access to a browser. A coding agent with Playwright MCP is effective in the same way a developer with a browser is effective - checking one’s own work is a good first step in a layered quality strategy.",
+      "source": "Mabl Blog",
+      "lang": "en",
+      "date": "Fri, 27 Nov 2026 14:32:43 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Test impact analysis: run the right tests faster | mabl",
+      "link": "https://www.mabl.com/blog/test-impact-analysis",
+      "summary": "Key takeaways  Test impact analysis runs only the tests mapped to the code a change touches. Predictive test selection ranks tests by past failures instead; Meta's model caught over 99.9% of regressions while running about a third of tests. Keep two safety nets: an always-run set and a scheduled ful...",
+      "source": "Mabl Blog",
+      "lang": "en",
+      "date": "Wed, 25 Nov 2026 17:00:00 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Why Engineering Needs a Technical Leadership Path | mabl",
+      "link": "https://www.mabl.com/blog/technical-leadership-career-path",
+      "summary": "Every engineering org has a ladder. Ours runs from new hire to principal engineer, and so does almost everyone else’s. It’s a good ladder because it tells engineers what’s expected at each step, and we expect most of our engineers to climb most of it.",
+      "source": "Mabl Blog",
+      "lang": "en",
+      "date": "Mon, 23 Nov 2026 19:48:19 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Agentic SDLC: from code generation to verification | mabl",
+      "link": "https://www.mabl.com/blog/agentic-sdlc",
+      "summary": "Key Takeaways  Agents now act at every stage of the SDLC, from spec to production. 46% of developers distrust the accuracy of AI output (Stack Overflow, 2025). Verification should run apart from the coding agent, against the deployed app. Set agent authority and human checkpoints stage by stage.",
+      "source": "Mabl Blog",
+      "lang": "en",
+      "date": "Thu, 19 Nov 2026 21:37:35 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Beyond Friday the 13th: Building trust in the enterprise | mabl",
+      "link": "https://www.mabl.com/blog/beyond-friday-the-13th-building-trust-in-the-enterprise",
+      "summary": "The week software made the news Last week, roughly 250 people in Chicago tried to push the Bean seven inches left to free a man supposedly trapped inside. It didn’t budge, making it the most resilient system in the news. City officials confirmed nobody was inside the Bean, yet the software outages d...",
+      "source": "Mabl Blog",
+      "lang": "en",
+      "date": "Thu, 19 Nov 2026 16:39:45 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Fragments: November 20",
+      "link": "https://martinfowler.com/fragments/2026-11-20.html",
+      "summary": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review.     Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%.   The measures of health come from CodeScene. The experiment looked at three L...",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "date": "2026-12-02T01:21:13.669032",
+      "ai_comment": ""
+    },
+    {
+      "title": "Data Contracts",
+      "link": "https://martinfowler.com/articles/data-contracts.html",
+      "summary": "Data contracts are a way to describe the contents and guarantees of      datasets. Simon Harrer and Arif Wider      describe in detail what they are and how to use them. They apply practices      from API design to data by treating them as data-providing services - such      as data products - whose...",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "date": "2026-12-02T01:21:13.669053",
+      "ai_comment": ""
+    },
+    {
+      "title": "Deterministic Simulation Testing",
+      "link": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
+      "summary": "Distributed systems are hard to test because partial failures overlap      with live traffic and the same fault can produce different execution traces      on different runs. Unmesh Joshi describes how      deterministic simulation testing addresses this by replacing real clocks,      networks, and ...",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "date": "2026-12-02T01:21:13.669064",
+      "ai_comment": ""
+    },
+    {
+      "title": "Bliki: Generated Glossary",
+      "link": "https://martinfowler.com/bliki/GeneratedGlossary.html",
+      "summary": "When we use LLMs in a specialized domain, such as the operations of any   reasonably-large organization, there is a lot of specialized vocabulary. Such   words and specialized meanings will be foreign to an LLM because they aren't   in its training set, making it harder for the LLM to be effective w...",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "date": "2026-12-02T01:21:13.669083",
+      "ai_comment": ""
+    },
+    {
+      "title": "Tests as data: ensuring AI-generated code does what we want",
+      "link": "https://martinfowler.com/articles/tests-as-data.html",
+      "summary": "Automated testing in the age of AI coding assistants is problematic:      when AI agents write both production and test code, developers risk losing      the assurance that automated tests protect against functional errors.      Matteo Vaccari makes three claims: (1) when AI writes the      code, de...",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "date": "2026-12-02T01:21:13.669094",
+      "ai_comment": ""
+    },
+    {
+      "title": "How to Write a Great Bug Report: Complete Guide with Templates (2026)",
+      "link": "https://dev.to/robonito/how-to-write-a-great-bug-report-complete-guide-with-templates-2026-37ig",
+      "summary": "A bug report that takes 5 minutes to write but enables a developer to reproduce and fix the issue in 20 minutes is a great bug report. A bug report that takes 15 minutes to write but requires 3 rounds of back-and-forth clarification before the developer can even see the problem is a waste of everyon...",
+      "source": "Dev.to - Testing",
+      "lang": "en",
+      "date": "Wed, 02 Dec 2026 01:07:35 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "Playwright Test Agents: Planner, Generator and Healer Explained (and Where They Fall Short)",
+      "link": "https://dev.to/robonito/playwright-test-agents-planner-generator-and-healer-explained-and-where-they-fall-short-4f7a",
+      "summary": "You run one command, open Claude Code or VS Code, and type \"plan tests for guest checkout\". A few minutes later you have a Markdown test plan, a folder of Playwright tests and an agent that offers to fix whichever ones fail.  That's the promise of Playwright Test Agents. It's real, and it's useful. ...",
+      "source": "Dev.to - Testing",
+      "lang": "en",
+      "date": "Wed, 02 Dec 2026 01:06:24 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "5 readers reviewed my Edge extensions — I shipped what they asked for in 24 hours",
+      "link": "https://dev.to/alapha888/5-readers-reviewed-my-edge-extensions-i-shipped-what-they-asked-for-in-24-hours-4e7p",
+      "summary": "Yesterday I published an honest review of my first two weeks with six Edge extensions: 3 installs, 0 sales, and the dashboards to prove it. Five readers left detailed comments. I replied to all of them — and then I shipped what they asked for. Here is what changed in the last 24 hours.   Buy links a...",
+      "source": "Dev.to - Testing",
+      "lang": "en",
+      "date": "Wed, 02 Dec 2026 00:46:31 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "Does re-running a GitHub Actions job pick up the latest main? Why your PR is still red",
+      "link": "https://dev.to/markus_delossantos_4f2ae/does-re-running-a-github-actions-job-pick-up-the-latest-main-why-your-pr-is-still-red-dj3",
+      "summary": "The fix is merged to main, you hit re-run, and your pull request fails with the very same error. That's expected: a re-run uses the original run's commit SHA and ref, and target branch updates aren't visible to the workflow until the pull request is updated. To test against the fix, update your pull...",
+      "source": "Dev.to - Testing",
+      "lang": "en",
+      "date": "Wed, 02 Dec 2026 00:17:59 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "I measured my log-to-Rec.709 LUTs at 18% grey. One was broken, and the spread was measurable.",
+      "link": "https://dev.to/gem3match/i-measured-my-log-to-rec709-luts-at-18-grey-one-was-broken-and-the-spread-was-measurable-4fcn",
+      "summary": "I built nine conversion LUTs — one per camera log curve — from the manufacturers' published transfer functions. Then I measured all nine at the one point that matters most: 18% grey.  Two things came out of it. One file had a real bug I had shipped. And even after fixing it, the nine files disagree ...",
+      "source": "Dev.to - Testing",
+      "lang": "en",
+      "date": "Wed, 02 Dec 2026 00:10:44 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "Q&A: Testing your own app's signup and OTP flow on Android 10, 11, 12 and 15 with cloud phones and cloud numbers",
+      "link": "https://dev.to/growthmktg/qa-testing-your-own-apps-signup-and-otp-flow-on-android-10-11-12-and-15-with-cloud-phones-and-2c3c",
+      "summary": "Disclosure first: I work with DuoPlus, on the growth marketing side. These are the questions I keep getting from small product teams when they ask how to test their own signup flow on more than one Android version. I've tried to answer them the way I would over coffee, including the parts where I'd ...",
+      "source": "Dev.to - QA",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 16:18:37 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "How Much Does It Cost to Hire a QA Engineer in 2026?",
+      "link": "https://dev.to/test-squad/how-much-does-it-cost-to-hire-a-qa-engineer-in-2026-1daf",
+      "summary": "The salary on a job ad is the easiest number to find and the least useful one. The real cost of a QA engineer includes benefits and payroll tax, the recruiter, the weeks the seat stays empty, and your team's interview time. And you may not need a full-time employee at all: a freelancer or an enginee...",
+      "source": "Dev.to - QA",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 09:02:21 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "We Tested the AI Prompts Testers Use Most. Here's What Actually Made the Answers Better",
+      "link": "https://dev.to/muhammad_usman_sqa/we-tested-the-ai-prompts-testers-use-most-heres-what-actually-made-the-answers-better-mjo",
+      "summary": "Testers copy the same prompts again and again: \"You are a senior QA engineer…\", \"Summarize these test results into a report…\". We wanted to know two things. Do the popular versions work? And can we get better answers with fewer tokens?  So we did it the way we test software. We collected the prompts...",
+      "source": "Dev.to - QA",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 07:55:33 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "How to Build a PCI-DSS & SOC 2 Compliant Mobile App Testing Pipeline in 2026",
+      "link": "https://dev.to/testers_hub_c12fc7ee590d1/how-to-build-a-pci-dss-soc-2-compliant-mobile-app-testing-pipeline-in-2026-1kmc",
+      "summary": "If your fintech app takes payments or handles customer financial data, mobile testing is not only a quality task. It is also part of the evidence your auditors and enterprise customers ask for.  This guide shows how to build a mobile testing pipeline that supports PCI-DSS and SOC 2 work, and what to...",
+      "source": "Dev.to - QA",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 07:15:07 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "The Request Was Approved. But Which Version Did the Manager Approve?",
+      "link": "https://dev.to/testers_hub_c12fc7ee590d1/the-request-was-approved-but-which-version-did-the-manager-approve-48e9",
+      "summary": "A manager receives a purchase request for $400. While the manager is reviewing it, the requester withdraws the request, changes the amount to $700 and submits it again.  The manager then returns to the approval screen and clicks Approve.  But which request did the manager approve: the original $400 ...",
+      "source": "Dev.to - QA",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 05:14:07 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "How to check Playwright HAR files for sensitive data before committing them",
+      "link": "https://dev.to/titangra16/how-to-check-playwright-har-files-for-sensitive-data-before-committing-them-4mbg",
+      "summary": "The first CI run on my demo pull request failed with two findings. The next run passed. Both runs checked the same file, fixtures/profile.har. The difference was two fields in a recorded API response.  I built HAR Privacy Check for developers who keep Playwright network recordings alongside their te...",
+      "source": "Dev.to - Playwright",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 23:53:23 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "Why an initial-load Playwright test stays green while Restart leaks duplicate keyboard listeners",
+      "link": "https://dev.to/dowon_yoon_b3927931bc9d38/why-an-initial-load-playwright-test-stays-green-while-restart-leaks-duplicate-keyboard-listeners-ne6",
+      "summary": "AI disclosure: All Chromium 151 / Playwright 1.62.0 experiments and regression tests ran locally on Windows 11 (Python 3.14.0). AI coding assistants (Codex and Antigravity) helped build the local test harness and edit this write-up; every measurement and test assertion below was verified directly ag...",
+      "source": "Dev.to - Playwright",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 20:16:20 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "mysql-crash-debugging",
+      "link": "https://dev.to/5uig3n3ris/mysql-crash-debugging-48ka",
+      "summary": "While working on my English Learning Platform, MySQL suddenly refused to start in XAMPP. Here’s how I tackled it.           The Problem   XAMPP’s MySQL module failed to launch. No useful error log, just silent failure.             Diagnosis   After some digging, I found:    ibdata1 was corrupted  ib...",
+      "source": "Dev.to - Playwright",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 18:38:32 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "My Playwright screenshot test mistook Save for a scrollbar",
+      "link": "https://dev.to/marshlw/my-playwright-screenshot-test-mistook-save-for-a-scrollbar-344d",
+      "summary": "I hid the Save button on a mobile form and ran my Playwright screenshot test. It passed. I ran it again against the same reference. Same result.  The clue was in the VisTest report:    {\"status\": \"passed\", \"suppressed_by_rule\": {\"scrollbar\": 1}}       The fixed bottom navigation covered the label. T...",
+      "source": "Dev.to - Playwright",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 16:48:29 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "Playwright flaky tests in CI: stop \"passed on retry\" going green (fails only in CI, part 3)",
+      "link": "https://dev.to/2unde/playwright-flaky-tests-in-ci-stop-passed-on-retry-going-green-fails-only-in-ci-part-3-3o4a",
+      "summary": "Parts 1 and 2 were about why a test passes on your machine and fails in CI. Twelve causes so far, most of them from your comments.  This part is about what happens next. Most teams answer a flaky test with a retry. The retry passes, the build goes green, and the cause stays in the suite.  So first t...",
+      "source": "Dev.to - Playwright",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 12:14:27 +0000",
+      "ai_comment": ""
+    },
+    {
+      "title": "I Ran the Official Spec Tests Against Two MCP SDKs. One Failed 44 of Them.",
+      "link": "https://medium.com/@raktimchandra26/i-ran-the-official-spec-tests-against-two-mcp-sdks-one-failed-44-of-them-6a455f861ad8?source=rss------software_testing-5",
+      "summary": "And why I didn&#x2019;t file a single bug report.Continue reading on Medium »",
+      "source": "Medium - Software Testing",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 23:31:04 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "Testing a Dental Claim Validation API at 100% Coverage — Without Writing a Single Payload by Hand",
+      "link": "https://medium.com/@alwaysonlabs/testing-a-dental-claim-validation-api-at-100-coverage-without-writing-a-single-payload-by-hand-e856dd3db89f?source=rss------software_testing-5",
+      "summary": "Turning the X12 837D implementation guide into a test-data generator that also knows which errors to expect.Continue reading on Medium »",
+      "source": "Medium - Software Testing",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 22:59:50 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "The AI Agent Passed Every Evaluation. I Still Wouldn’t Release It.",
+      "link": "https://sureshparimi.medium.com/the-ai-agent-passed-every-evaluation-i-still-wouldnt-release-it-784bb89051de?source=rss------software_testing-5",
+      "summary": "The agent gave the right answer.Continue reading on Medium »",
+      "source": "Medium - Software Testing",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 21:39:50 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "What a New QA Engineer Should Learn in Their First Week",
+      "link": "https://blog.cubed.run/what-a-new-qa-engineer-should-learn-in-their-first-week-434b46941159?source=rss------software_testing-5",
+      "summary": "Tools change from team to team. These testing basics carry over everywhere and make a new QA engineer useful fast.Continue reading on Cubed »",
+      "source": "Medium - Software Testing",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 20:07:39 GMT",
+      "ai_comment": ""
+    },
+    {
+      "title": "MCP Server Testing: Catch the Error That Leaks Your DB Password",
+      "link": "https://medium.com/@mehdigolzari.official/mcp-server-testing-catch-the-error-that-leaks-your-db-password-6cb005cb4a9d?source=rss------software_testing-5",
+      "summary": "A crashed tool&#x2019;s error message goes straight to the model, and your output schema won&#x2019;t strip extra fields. Four in-memory tests catch&#x2026;Continue reading on Medium »",
+      "source": "Medium - Software Testing",
+      "lang": "en",
+      "date": "Tue, 01 Dec 2026 20:06:21 GMT",
+      "ai_comment": ""
+    }
+  ],
+  "nihat_yorum": ""
+}
